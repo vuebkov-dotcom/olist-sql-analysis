@@ -38,3 +38,12 @@
 
 4. Сверьте число строк через [03_check_import.sql](sql/03_check_import.sql). Дополнительные проверки лежат в [sql/quality](sql/quality/).
 5. Выполните [04_orders_mart.sql](sql/04_orders_mart.sql), чтобы создать витрину. Затем запустите анализ [продаж](sql/05_sales_analysis.sql), [доставки](sql/06_delivery_analysis.sql) и [продавцов](sql/07_seller_analysis.sql).
+
+## Анализ доставки в Python
+
+[Ноутбук: опоздания доставки и оценки заказов](olist_delivery_reviews.ipynb)
+
+Оценки 1–2 получили 62,42% заказов с опозданием и 9,27% заказов без опоздания.
+
+Для запуска нужны pandas, matplotlib и выгрузка `core.orders_mart`.
+Сохраните выгрузку как `orders_mart_202611201538.csv` рядом с ноутбуком. 
